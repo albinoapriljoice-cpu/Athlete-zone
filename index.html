@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Athlete Zone | Sports E-Commerce</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+        <div class="nav-container">
+
+            <a href="#" class="logo">
+                ATHLETE<span>ZONE</span>
+            </a>
+
+            <nav class="navigation">
+                <a href="#home">Home</a>
+                <a href="#sports">Sports</a>
+                <a href="#shop">Shop</a>
+                <a href="#about">About</a>
+            </nav>
+
+            <button class="cart-button" id="cartButton">
+                🛒 Cart
+                <span id="cartCount">0</span>
+            </button>
+
+        </div>
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    BUILT FOR EVERY ATHLETE
+                </p>
+
+                <h1>
+                    YOUR SPORT.<br>
+                    <span>YOUR GEAR.</span><br>
+                    YOUR GAME.
+                </h1>
+
+                <p class="hero-description">
+                    Sports-specific equipment and apparel for athletes
+                    who train, compete, and never settle.
+                </p>
+
+                <a href="#shop" class="primary-button">
+                    SHOP EQUIPMENT →
+                </a>
+
+            </div>
+
+
+            <div class="hero-visual">
+
+                <div class="hero-ball">
+                    🏀
+                </div>
+
+                <div class="hero-visual-text">
+                    <p>SPORT READY</p>
+
+                    <h2>
+                        Gear matched<br>
+                        to your game.
+                    </h2>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SPORTS ================= -->
+
+        <section class="sports-section" id="sports">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">
+                        CHOOSE YOUR SPORT
+                    </p>
+
+                    <h2>
+                        Shop by Sport
+                    </h2>
+                </div>
+
+            </div>
+
+
+            <div class="sports-grid">
+
+                <button class="sport-button active" data-sport="All">
+                    🔥
+                    <span>All</span>
+                </button>
+
+                <button class="sport-button" data-sport="Basketball">
+                    🏀
+                    <span>Basketball</span>
+                </button>
+
+                <button class="sport-button" data-sport="Running">
+                    🏃
+                    <span>Running</span>
+                </button>
+
+               <button class="sport-button" data-sport="Volleyball">
+                    🏐
+                    <span>Volleyball</span>
+                </button>
+
+                <button class="sport-button" data-sport="Pickleball">
+                    🥒
+                    <span>Pickleball</span>
+                </button>
+            </div>
+
+        </section>
+
+
+        <!-- ================= SHOP ================= -->
+
+        <section class="shop-section" id="shop">
+
+            <div class="section-heading shop-heading">
+
+                <div>
+
+                    <p class="eyebrow">
+                        ATHLETE ESSENTIALS
+                    </p>
+
+                    <h2 id="shopTitle">
+                        All Products
+                    </h2>
+
+                </div>
+
+
+                <div class="search-box">
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search gear..."
+                    >
+
+                    🔎
+
+                </div>
+
+            </div>
+
+
+            <div
+                class="products-grid"
+                id="productsContainer">
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT ================= -->
+
+        <section class="about-section" id="about">
+
+            <div>
+
+                <p class="eyebrow">
+                    WHY ATHLETE ZONE?
+                </p>
+
+                <h2>
+                    ONE STORE.<br>
+                    EVERY SPORT.
+                </h2>
+
+            </div>
+
+            <p>
+                Athlete Zone makes it easier for athletes to find
+                equipment designed specifically for their sport.
+                From basketball and football to volleyball,
+                pickleball, badminton, and more — every product
+                belongs to a game.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= CART OVERLAY ================= -->
+
+    <div
+        class="cart-overlay"
+        id="cartOverlay">
+    </div>
+
+
+    <!-- ================= CART ================= -->
+
+    <aside
+        class="cart-sidebar"
+        id="cartSidebar">
+
+        <div class="cart-header">
+
+            <h2>
+                Your Cart
+            </h2>
+
+            <button
+                id="closeCart">
+                ✕
+            </button>
+
+        </div>
+
+
+        <div
+            class="cart-items"
+            id="cartItems">
+        </div>
+
+
+        <div class="cart-footer">
+
+            <div class="cart-total">
+
+                <span>
+                    Total
+                </span>
+
+                <strong id="cartTotal">
+                    ₱0
+                </strong>
+
+            </div>
+
+
+            <button
+                class="checkout-button"
+                id="checkoutButton">
+
+                CHECKOUT
+
+            </button>
+
+
+            <small>
+                Demo checkout only. No database or payment
+                gateway is connected.
+            </small>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ================= TOAST ================= -->
+
+    <div
+        class="toast"
+        id="toast">
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
